@@ -9,7 +9,9 @@ import ColorPicker from "./ColorPicker"
 import MyCar from "./MyCar"
 import MyFood from "./Foods"
 import MyCarProduction from "./MyCarProduction"
-
+import MyCounter from "./MyCounter"
+import Dimension from "./Dimention"
+import DigitalClock from "./DigitalClock"
 
 function App() {
  
@@ -17,7 +19,7 @@ function App() {
     <>
       <Header/>
       
-      <MyCarProduction/>
+      <DigitalClock/>
 
       <Footer/>
     </>
