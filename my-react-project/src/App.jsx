@@ -6,7 +6,9 @@ import MyComponents from "./MyComponent"
 import Counter from "./Counter"
 import InputComponent from "./InputComponent"
 import ColorPicker from "./ColorPicker"
-
+import MyCar from "./MyCar"
+import MyFood from "./Foods"
+import MyCarProduction from "./MyCarProduction"
 
 
 function App() {
@@ -15,7 +17,7 @@ function App() {
     <>
       <Header/>
       
-      <ColorPicker/>
+      <MyCarProduction/>
 
       <Footer/>
     </>
