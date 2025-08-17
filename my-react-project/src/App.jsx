@@ -12,6 +12,7 @@ import MyCarProduction from "./MyCarProduction"
 import MyCounter from "./MyCounter"
 import Dimension from "./Dimention"
 import DigitalClock from "./DigitalClock"
+import ComponantA from "./UseContext/ComponantA"
 
 function App() {
  
@@ -19,7 +20,7 @@ function App() {
     <>
       <Header/>
       
-      <DigitalClock/>
+      <ComponantA/>
 
       <Footer/>
     </>
