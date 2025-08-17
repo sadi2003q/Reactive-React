@@ -13,6 +13,8 @@ import MyCounter from "./MyCounter"
 import Dimension from "./Dimention"
 import DigitalClock from "./DigitalClock"
 import ComponantA from "./UseContext/ComponantA"
+import Component from "./UseRef/Component"
+import StopWatch from "./StopWatch/StopWatch"
 
 function App() {
  
@@ -20,7 +22,7 @@ function App() {
     <>
       <Header/>
       
-      <ComponantA/>
+      <StopWatch/>
 
       <Footer/>
     </>
